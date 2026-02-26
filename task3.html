@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SyntecxHub Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f9fafb;
+    color:#111827;
+}
+
+/* ===== NAVBAR ===== */
+header{
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+nav a{
+    text-decoration:none;
+    margin-left:20px;
+    color:#374151;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#2563eb;
+}
+
+/* ===== TITLE ===== */
+.gallery-title{
+    text-align:center;
+    padding:50px 20px 20px;
+}
+
+.gallery-title h1{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+/* ===== GALLERY GRID ===== */
+.gallery{
+    padding:40px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* ===== IMAGE CARD ===== */
+.image-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+    cursor:pointer;
+}
+
+.image-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.5s ease;
+}
+
+/* Hover Zoom */
+.image-card:hover img{
+    transform:scale(1.1);
+}
+
+/* Overlay */
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    transition:0.5s ease;
+}
+
+.image-card:hover .overlay{
+    opacity:1;
+}
+
+/* Caption */
+.caption{
+    color:white;
+    font-size:18px;
+    text-align:center;
+    transform:translateY(20px);
+    transition:0.4s ease;
+}
+
+.image-card:hover .caption{
+    transform:translateY(0);
+}
+
+/* ===== CTA BUTTONS ===== */
+.buttons{
+    text-align:center;
+    padding:40px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    margin:10px;
+    background:#2563eb;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(37,99,235,0.4);
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    color:white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .gallery-title h1{
+        font-size:26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Syntecx_Hub</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="gallery-title">
+    <h1>Beautiful Image Gallery</h1>
+    <p>Hover over images to explore</p>
+</div>
+
+<section class="gallery">
+
+    <div class="image-card">
+        <img src="https://picsum.photos/500/400?1" alt="Image 1">
+        <div class="overlay">
+            <div class="caption">Mountain View</div>
+        </div>
+    </div>
+
+    <div class="image-card">
+        <img src="https://picsum.photos/500/400?2" alt="Image 2">
+        <div class="overlay">
+            <div class="caption">City Lights</div>
+        </div>
+    </div>
+
+    <div class="image-card">
+        <img src="https://picsum.photos/500/400?3" alt="Image 3">
+        <div class="overlay">
+            <div class="caption">Nature Forest</div>
+        </div>
+    </div>
+
+    <div class="image-card">
+        <img src="https://picsum.photos/500/400?4" alt="Image 4">
+        <div class="overlay">
+            <div class="caption">Ocean Sunset</div>
+        </div>
+    </div>
+
+    <div class="image-card">
+        <img src="https://picsum.photos/500/400?5" alt="Image 5">
+        <div class="overlay">
+            <div class="caption">Desert Landscape</div>
+        </div>
+    </div>
+
+    <div class="image-card">
+        <img src="https://picsum.photos/500/400?6" alt="Image 6">
+        <div class="overlay">
+            <div class="caption">Snow Mountains</div>
+        </div>
+    </div>
+
+</section>
+
+<div class="buttons">
+    <a href="#" class="btn">Link 1</a>
+    <a href="#" class="btn">Link 2</a>
+</div>
+
+<footer>
+    © 2026 SuntecxHub | All Rights Reserved
+</footer>
+
+</body>
+</html>
